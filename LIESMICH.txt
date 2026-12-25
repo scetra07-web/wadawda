@@ -1,0 +1,19 @@
+Snow Visuals 1.1.0
+
+BAUEN
+  Alles in dein GitHub-Repo hochladen -> Tab "Actions" -> "build" -> Artefakt "SnowVisuals" (die jar).
+
+TASTEN (in Minecraft unter Steuerung änderbar)
+  Rechte Shift  Menü
+  K             Lyrics Play/Pause
+  J             Lyrics von vorne
+
+SKY LYRICS
+  Menü -> "Sky Lyrics" -> Songname eingeben -> Suchen -> Song anklicken.
+  Dann den Song in Spotify/YouTube starten und gleichzeitig J drücken.
+  Läuft es versetzt: "+0.5s" (Lyrics früher) / "-0.5s" (später).
+  Eigene .lrc-Dateien: config/snowvisuals/lyrics/
+  Die Suche geht über lrclib.net (es wird nur dein Suchtext gesendet).
+  Eigene Farbe: Colors -> "Lyrics", dann Look "Eigene Farbe".
+
+Neue Visuals sind standardmäßig aus, du schaltest sie im Menü an.
